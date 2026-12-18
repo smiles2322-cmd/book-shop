@@ -82,7 +82,7 @@
     { "@type": "Question", "name": "How scary is The Mirror That Ate The Hotel?", "acceptedAnswer": { "@type": "Answer", "text": "It is an eerie, atmospheric ghost story rather than a gore book, dread, mystery, and a mirror with an appetite, built around Agnes, her ledgers, and the guests who never quite left. It is written for adult readers 18 to 45 who love horror, supernatural thriller, haunted locations, eerie mysteries, psychological suspense, and dark atmospheric storytelling." } },
     { "@type": "Question", "name": "Is Room 309 real?", "acceptedAnswer": { "@type": "Answer", "text": "In the book, Room 309 is in the ledger, it is in the computer, and it is not in the hallway. That is all Agnes will say, and she is the one holding the pen. The hotel has 112 rooms and 111 accounted for, and the lobby mirror stirs at 2:51 a.m." } },
     { "@type": "Question", "name": "Can my book club or library get a copy of The Mirror That Ate The Hotel?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, any library can order the paperback or hardcover through its usual suppliers using ISBN 9798165727290. Book clubs, the paperback travels well, and there is plenty to argue about by the last chapter." } },
-    { "@type": "Question", "name": "What is Hotel Aurelian Puzzle Night?", "acceptedAnswer": { "@type": "Answer", "text": "It is the one game from the book, built for playing instead of reading. Six doors, Rooms 101 to 106, each one a different puzzle, Memory Keys, Bell Sequence, Lobby Lights, Mirror Tiles, Hidden Lobby, and Master Lock. Room 101 is free to play. Pay $3.99 on Cash App to $oma2322 to unlock Rooms 102 to 106 after Room 101 free. Every finish saves rooms and adds to your score, and finishing all six saves the whole night." } },
+    { "@type": "Question", "name": "What is Hotel Aurelian Puzzle Night?", "acceptedAnswer": { "@type": "Answer", "text": "It is the one game from the book, built for playing instead of reading. Six doors, Room 101, Bunkroom A, Bunkroom B, Room 607, Room 903, and Room 309, each one a different puzzle, Memory Keys, Bell Sequence, Lobby Lights, Mirror Tiles, Hidden Lobby, and Master Lock. Room 101 is free to play. The other five doors are $5.99 each or $24.99 for all five, or free with the unlock code printed inside the paperback and hardcover. Every finish saves rooms and adds to your score, and finishing all six saves the whole night." } },
     { "@type": "Question", "name": "How do I leave a review for The Mirror That Ate The Hotel?", "acceptedAnswer": { "@type": "Answer", "text": "If you have read it, please leave an honest review on the Amazon product page. Honest only, any rating you truly feel. That helps the next reader far more than any advertisement." } },
     { "@type": "Question", "name": "What is The Mirror That Ate The Hotel about?", "acceptedAnswer": { "@type": "Answer", "text": "The Mirror That Ate The Hotel by Tammy Michelli is a ghost story told in debits and credits about night auditor Agnes Szabo, a hotel that keeps its books in ink, and a lobby mirror that digests its guests. One hundred and twelve rooms, she can account for one hundred and eleven. Room 309 is missing." } }
   ]
@@ -182,7 +182,8 @@
   @media (max-width:760px){ .cols{grid-template-columns:1fr} }
   .cols p{margin:0 0 14px;font-size:1.02rem}
   .pull{font-family:"Spectral",serif;font-style:italic;font-size:1.45rem;line-height:1.4;border-left:4px solid var(--oxblood);padding-left:18px;margin:26px 0 0;max-width:44ch}
-  .dark-band .pull{border-color:#d3ab52}
+  @media (prefers-color-scheme: dark){ .puzzle-panel{border-top-color:var(--teal)} }
+  .dark-band .pull{border-color:var(--oxblood)}
   .chapter-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
   @media (max-width:760px){ .chapter-strip{grid-template-columns:1fr} }
   .chapter-strip figure{margin:0}
@@ -247,7 +248,7 @@
   .hero-game.puzzle{background:var(--brass);color:#fff8e6}
   @media (prefers-color-scheme: dark){ .hero-game.puzzle{color:#241a04} }
   /* puzzle night */
-  .puzzle-panel{margin-top:34px;background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--brass);border-radius:6px;padding:26px;box-shadow:var(--shadow)}
+  .puzzle-panel{margin-top:34px;background:var(--card);border:1px solid var(--rule);border-top:4px solid #143830;border-radius:6px;padding:26px;box-shadow:var(--shadow)}
   .puzzle-panel h3{font-size:1.45rem;margin-bottom:6px}
   .puzzle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
   @media (max-width:760px){ .puzzle-grid{grid-template-columns:1fr 1fr} }
@@ -257,6 +258,7 @@
   .puzzle-item h4{font-family:"Spectral",serif;font-size:1.05rem;margin:4px 0 4px}
   .puzzle-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
   .puzzle-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:20px}
+  @media (max-width:560px){ .puzzle-panel{padding:22px 16px} .puzzle-actions{display:flex;flex-direction:column;align-items:stretch;gap:10px} .puzzle-actions a{display:block;width:100%;box-sizing:border-box;margin:0;text-align:center;white-space:normal;font-size:.95rem;line-height:1.3;padding:12px 12px;min-height:46px} }
   .puzzle-note{font-size:.88rem;color:var(--ink-soft);margin:10px 0 0}
   .seo-sub{font-family:"Spectral",serif;font-size:1.05rem;font-weight:600;color:var(--teal);margin:10px 0 0;line-height:1.4}
   .seo-intro{font-size:1rem;color:var(--ink-soft);max-width:58ch;margin:16px 0 0;line-height:1.65}
@@ -395,7 +397,7 @@
   <div class="wrap">
     <span class="stamp">From the novel · Play in your browser</span>
     <h2 style="font-size:1.9rem">Hotel Aurelian Puzzle Night, the Game from The Mirror That Ate The Hotel</h2>
-    <p class="section-intro">One game from the horror novel by Tammy Michelli. Six different puzzles, quick to play, with almost no reading. Finish them all and save the whole night. Room 101 is free, pay $3.99 on Cash App to $oma2322 to unlock Rooms 102 to 106.</p>
+    <p class="section-intro">One game from the horror novel by Tammy Michelli. Six different puzzles, quick to play, with almost no reading. Finish them all and save the whole night. Room 101 is free to play. Bunkroom A, Bunkroom B, Room 607, Room 903, and the missing Room 309 are sealed: $5.99 each or $24.99 for all five, or free with the unlock code printed inside the paperback and hardcover.</p>
 
     <div class="puzzle-panel">
       <h3>Six doors, six puzzles</h3>
@@ -407,36 +409,36 @@
           <p>Flip two cards at a time and match all eight pairs of keys, bells, and lobby things.</p>
         </div>
         <div class="puzzle-item">
-          <span class="room">Room 102</span>
+          <span class="room">Bunkroom A</span>
           <h4>Bell Sequence</h4>
           <p>Listen to the desk bells ring, then tap them back in the same order. Clear five rounds.</p>
         </div>
         <div class="puzzle-item">
-          <span class="room">Room 103</span>
+          <span class="room">Bunkroom B</span>
           <h4>Lobby Lights</h4>
           <p>Tap a lamp to switch it and the lamps beside it. Turn every lamp off to close the lobby.</p>
         </div>
         <div class="puzzle-item">
-          <span class="room">Room 104</span>
+          <span class="room">Room 607</span>
           <h4>Mirror Tiles</h4>
           <p>Slide the numbered tiles into the empty space until they run in order, one to eight.</p>
         </div>
         <div class="puzzle-item">
-          <span class="room">Room 105</span>
+          <span class="room">Room 903</span>
           <h4>Hidden Lobby</h4>
           <p>Six things are lost somewhere in the lobby. Spot each one and tap it when you find it.</p>
         </div>
         <div class="puzzle-item">
-          <span class="room">Room 106</span>
+          <span class="room">Room 309</span>
           <h4>Master Lock</h4>
           <p>The portrait over the desk holds the code. Match its four pictures on the dials and try the lock.</p>
         </div>
       </div>
       <div class="puzzle-actions">
-        <a class="btn-solid" href="https://muse.ai/s/hotel-aurelian-puzzle-night-mxv6x0xaoxdv1x0a/B_pPuPPTfaRK5QoqHMu1DovNJJMDlWirOzGA-CNV1e0" target="_blank" rel="noopener" aria-label="Play Hotel Aurelian Puzzle Night, the game from The Mirror That Ate The Hotel, Room 101 free">Play Puzzle Night, Room 101 Free →</a>
-        <a class="btn-outline" href="https://cash.app/$oma2322" target="_blank" rel="noopener" aria-label="Pay $3.99 on Cash App to $oma2322 to unlock Rooms 102 to 106 in Hotel Aurelian Puzzle Night">Pay $3.99 on Cash App, $oma2322</a>
+        <a class="btn-solid" href="https://hotel-aurelian-puzzle-night.vercel.app" target="_blank" rel="noopener" aria-label="Play Hotel Aurelian Puzzle Night, the game from The Mirror That Ate The Hotel, Room 101 free">Play Puzzle Night, Room 101 Free →</a>
+        <a class="btn-outline" href="#buy" aria-label="Buy The Mirror That Ate The Hotel and unlock all five sealed doors free">Buy the Book, Unlock All Five Doors Free →</a>
       </div>
-      <p class="puzzle-note">Puzzle Night opens in a new tab. Room 101 is free to play in your browser, with a sound toggle on the game page. Pay $3.99 on Cash App to $oma2322 to unlock Rooms 102 to 106 after Room 101 free.</p>
+      <p class="puzzle-note">Puzzle Night opens in a new tab. Room 101 is free to play in your browser, with a sound toggle on the game page. Unlock the five sealed doors there for $5.99 each or $24.99 for all five. Bought the Paperback ($14.99) or Hardcover ($24.99)? The code printed inside opens all five sealed doors free.</p>
     </div>
   </div>
 </section>
@@ -463,7 +465,7 @@
         <tr><th>Imprint</th><td>Independently published</td></tr>
         <tr><th>Published</th><td>October 28, 2026</td></tr>
         <tr><th>Sold by</th><td>Amazon.com only at this time, Kindle, paperback and hardcover</td></tr>
-        <tr><th>Puzzle game</th><td>Hotel Aurelian Puzzle Night, six puzzles behind Rooms 101 to 106. Finish them all and save all 112 rooms. Use the Play Puzzle Night button in the Puzzle Night section above.</td></tr>
+        <tr><th>Puzzle game</th><td>Hotel Aurelian Puzzle Night, six puzzles behind Room 101, Bunkroom A, Bunkroom B, Room 607, Room 903, and Room 309. Finish them all and save all 112 rooms. Use the Play Puzzle Night button in the Puzzle Night section above.</td></tr>
       </table>
       <h3 style="margin-top:26px;font-size:1.1rem">Find it by keyword</h3>
       <div class="kw-chips">
@@ -504,7 +506,7 @@
         </details>
         <details class="faq">
           <summary>What is Puzzle Night?</summary>
-          <p>It is the one game from the book, built for playing instead of reading. Six doors, Rooms 101 to 106, each one a different puzzle, Memory Keys, Bell Sequence, Lobby Lights, Mirror Tiles, Hidden Lobby, and Master Lock. Every finish saves rooms and adds to your score, and finishing all six saves the whole night. Use the Play Puzzle Night button in the Puzzle Night section above. Room 101 is free to play.</p>
+          <p>It is the one game from the book, built for playing instead of reading. Six doors, Room 101, Bunkroom A, Bunkroom B, Room 607, Room 903, and Room 309, each one a different puzzle, Memory Keys, Bell Sequence, Lobby Lights, Mirror Tiles, Hidden Lobby, and Master Lock. Every finish saves rooms and adds to your score, and finishing all six saves the whole night. Use the Play Puzzle Night button in the Puzzle Night section above. Room 101 is free to play. The other five doors are $5.99 each or $24.99 for all five, or free with the unlock code printed inside the paperback and hardcover.</p>
         </details>
         <details class="faq">
           <summary>How do I leave a review?</summary>
@@ -513,7 +515,7 @@
       </div>
 
       <div class="author-note" style="margin-top:28px">
-        <div class="sig">— Tammy<br>Michelli</div>
+        <div class="sig">Tammy<br>Michelli</div>
         <div>
           <h3 style="font-size:1.15rem;margin-bottom:6px">About the author</h3>
           <p style="margin:0;color:var(--ink-soft)">Tammy Michelli is a writer and published songwriter. She writes first and foremost, and lives to sing. She is the author of The Mirror That Ate The Hotel, a ghost story told in debits and credits about a night auditor, a hotel that keeps its books in ink, and a lobby mirror that digests its guests. Her work draws on long nights, family life, and stories nobody else sings. She is the mother of two adult daughters, and writes for readers who like horror eerie, funny, and human, with a mystery at its heart.</p>
